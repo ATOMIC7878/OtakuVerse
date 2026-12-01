@@ -1,5 +1,7 @@
 # OtakuVerse - Where Knowledge Meets Infinity
 
+<img src="project-motion.gif" width="920" alt="A bookmark moves between pages in an open notebook." />
+
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
 ![Node](https://img.shields.io/badge/node-20.x-green)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-brightgreen)
